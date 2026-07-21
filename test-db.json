@@ -1,0 +1,427 @@
+{
+  "subjects": [
+    {
+      "id": 1,
+      "name": "데이터베이스"
+    },
+    {
+      "id": 2,
+      "name": "운영체제"
+    },
+    {
+      "id": 3,
+      "name": "알고리즘"
+    },
+    {
+      "id": 4,
+      "name": "인공지능"
+    }
+  ],
+  "students": [
+    {
+      "id": 1,
+      "studentNo": "001",
+      "name": "홍길동",
+      "phone": "010-1111-1111",
+      "sex": "여",
+      "email": "aaa01@email.com",
+      "subjectId": 1
+    },
+    {
+      "id": 2,
+      "studentNo": "002",
+      "name": "김진영",
+      "phone": "010-2222-2222",
+      "sex": "남",
+      "email": "bbb02@email.com",
+      "subjectId": 2
+    },
+    {
+      "id": 3,
+      "studentNo": "003",
+      "name": "나철진",
+      "phone": "010-3333-3333",
+      "sex": "남",
+      "email": "ccc03@email.com",
+      "subjectId": 3
+    },
+    {
+      "id": 4,
+      "studentNo": "004",
+      "name": "이익수",
+      "phone": "010-4444-4444",
+      "sex": "남",
+      "email": "ddd04@email.com",
+      "subjectId": 4
+    },
+    {
+      "id": 5,
+      "studentNo": "005",
+      "name": "이제문",
+      "phone": "010-5555-5555",
+      "sex": "남",
+      "email": "eee05@email.com",
+      "subjectId": 1
+    },
+    {
+      "id": 6,
+      "studentNo": "006",
+      "name": "김영우",
+      "phone": "010-6666-6666",
+      "sex": "남",
+      "email": "fff06@email.com",
+      "subjectId": 2
+    },
+    {
+      "id": 7,
+      "studentNo": "007",
+      "name": "주한요",
+      "phone": "010-7777-7777",
+      "sex": "남",
+      "email": "ggg07@email.com",
+      "subjectId": 3
+    },
+    {
+      "id": 8,
+      "studentNo": "008",
+      "name": "김숙홍",
+      "phone": "010-8888-8888",
+      "sex": "남",
+      "email": "hhh08@email.com",
+      "subjectId": 4
+    },
+    {
+      "id": 9,
+      "studentNo": "009",
+      "name": "홍영수",
+      "phone": "010-9999-9999",
+      "sex": "남",
+      "email": "iii09@email.com",
+      "subjectId": 1
+    },
+    {
+      "id": 10,
+      "studentNo": "010",
+      "name": "박원종",
+      "phone": "010-0000-0000",
+      "sex": "남",
+      "email": "jjj10@email.com",
+      "subjectId": 2
+    },
+    {
+      "id": 11,
+      "studentNo": "011",
+      "name": "변준호",
+      "phone": "010-0101-0101",
+      "sex": "남",
+      "email": "kkk11@email.com",
+      "subjectId": 3
+    },
+    {
+      "id": 12,
+      "studentNo": "012",
+      "name": "고희정",
+      "phone": "010-0202-0202",
+      "sex": "여",
+      "email": "lll12@email.com",
+      "subjectId": 4
+    },
+    {
+      "id": 13,
+      "studentNo": "013",
+      "name": "신철대",
+      "phone": "010-0303-0303",
+      "sex": "남",
+      "email": "mmm13@email.com",
+      "subjectId": 1
+    },
+    {
+      "id": 14,
+      "studentNo": "014",
+      "name": "서윤정",
+      "phone": "010-0404-0404",
+      "sex": "여",
+      "email": "nnn14@email.com",
+      "subjectId": 2
+    },
+    {
+      "id": 15,
+      "studentNo": "015",
+      "name": "오화순",
+      "phone": "010-0505-0505",
+      "sex": "여",
+      "email": "ooo15@email.com",
+      "subjectId": 3
+    },
+    {
+      "id": 16,
+      "studentNo": "016",
+      "name": "박재인",
+      "phone": "010-0606-0606",
+      "sex": "남",
+      "email": "ppp16@email.com",
+      "subjectId": 4
+    },
+    {
+      "id": 17,
+      "studentNo": "017",
+      "name": "최현복",
+      "phone": "010-0707-0707",
+      "sex": "남",
+      "email": "qqq17@email.com",
+      "subjectId": 1
+    },
+    {
+      "id": 18,
+      "studentNo": "018",
+      "name": "임봉영",
+      "phone": "010-0808-0808",
+      "sex": "남",
+      "email": "rrr18@email.com",
+      "subjectId": 2
+    },
+    {
+      "id": 19,
+      "studentNo": "019",
+      "name": "장영만",
+      "phone": "010-0909-0909",
+      "sex": "남",
+      "email": "sss19@email.com",
+      "subjectId": 3
+    },
+    {
+      "id": 20,
+      "studentNo": "020",
+      "name": "박주용",
+      "phone": "010-1010-1010",
+      "sex": "남",
+      "email": "ttt20@email.com",
+      "subjectId": 4
+    },
+    {
+      "id": 21,
+      "studentNo": "021",
+      "name": "황하지",
+      "phone": "010-1111-1111",
+      "sex": "남",
+      "email": "ttt20@email.com",
+      "subjectId": 2
+    },
+    {
+      "id": 22,
+      "studentNo": "022",
+      "name": "유환치",
+      "phone": "010-2222-2222",
+      "sex": "남",
+      "email": "ttt20@email.com",
+      "subjectId": 4
+    },
+    {
+      "id": 23,
+      "studentNo": "023",
+      "name": "성희지",
+      "phone": "010-3333-3333",
+      "sex": "남",
+      "email": "sttt20@email.com",
+      "subjectId": 1
+    },
+    {
+      "id": 24,
+      "studentNo": "024",
+      "name": "박철용",
+      "phone": "010-4444-5555",
+      "sex": "남",
+      "email": "ttt20@email.com",
+      "subjectId": 3
+    },
+    {
+      "id": 25,
+      "studentNo": "025",
+      "name": "이주연",
+      "phone": "010-5555-6666",
+      "sex": "남",
+      "email": "ttt20@email.com",
+      "subjectId": 4
+    },
+    {
+      "id": 26,
+      "studentNo": "026",
+      "name": "김철지",
+      "phone": "010-1111-2222",
+      "sex": "남",
+      "email": "ttt20@email.com",
+      "subjectId": 2
+    },
+    {
+      "id": 27,
+      "studentNo": "027",
+      "name": "이화상",
+      "phone": "010-3333-4444",
+      "sex": "남",
+      "email": "ttt20@email.com",
+      "subjectId": 4
+    },
+    {
+      "id": 28,
+      "studentNo": "028",
+      "name": "백영규",
+      "phone": "010-7777-8888",
+      "sex": "남",
+      "email": "ttt20@email.com",
+      "subjectId": 3
+    },
+    {
+      "id": 29,
+      "studentNo": "029",
+      "name": "김화인",
+      "phone": "010-9999-0000",
+      "sex": "여",
+      "email": "ttt20@email.com",
+      "subjectId": 4
+    },
+    {
+      "id": 30,
+      "studentNo": "030",
+      "name": "김만기",
+      "phone": "010-2222-8888",
+      "sex": "남",
+      "email": "ttt20@email.com",
+      "subjectId": 1
+    },
+    {
+      "id": 31,
+      "studentNo": "031",
+      "name": "김진우",
+      "phone": "010-3333-4444",
+      "sex": "남",
+      "email": "ttt20@email.com",
+      "subjectId": 4
+    },
+    {
+      "id": 32,
+      "studentNo": "032",
+      "name": "박남영",
+      "phone": "010-5655-7777",
+      "sex": "남",
+      "email": "ttt20@email.com",
+      "subjectId": 2
+    },
+    {
+      "id": 33,
+      "studentNo": "033",
+      "name": "이식동",
+      "phone": "010-3434-2342",
+      "sex": "남",
+      "email": "ttt20@email.com",
+      "subjectId": 2
+    },
+    {
+      "id": 34,
+      "studentNo": "034",
+      "name": "박하정",
+      "phone": "010-1122-1122",
+      "sex": "여",
+      "email": "ttt20@email.com",
+      "subjectId": 4
+    },
+    {
+      "id": 35,
+      "studentNo": "035",
+      "name": "박룡성",
+      "phone": "010-2233-3344",
+      "sex": "남",
+      "email": "ttt20@email.com",
+      "subjectId": 3
+    },
+    {
+      "id": 36,
+      "studentNo": "036",
+      "name": "곽구인",
+      "phone": "010-4455-6677",
+      "sex": "남",
+      "email": "ttt20@email.com",
+      "subjectId": 4
+    },
+    {
+      "id": 37,
+      "studentNo": "037",
+      "name": "김균진",
+      "phone": "010-8899-0099",
+      "sex": "남",
+      "email": "ttt20@email.com",
+      "subjectId": 4
+    },
+    {
+      "id": 38,
+      "studentNo": "038",
+      "name": "김정희",
+      "phone": "010-9988-9988",
+      "sex": "여",
+      "email": "ttt20@email.com",
+      "subjectId": 3
+    },
+    {
+      "id": 39,
+      "studentNo": "039",
+      "name": "황찬금",
+      "phone": "010-3434-4545",
+      "sex": "남",
+      "email": "ttt20@email.com",
+      "subjectId": 1
+    },
+    {
+      "id": 40,
+      "studentNo": "040",
+      "name": "고영은",
+      "phone": "010-5656-6767",
+      "sex": "여",
+      "email": "ttt20@email.com",
+      "subjectId": 2
+    },
+    {
+      "studentNo": "041",
+      "name": "임꺽정",
+      "phone": "111-1111-1111",
+      "email": "lim@email.com",
+      "sex": "남",
+      "subjectId": 1,
+      "id": 41
+    },
+    {
+      "studentNo": "041",
+      "name": "임꺽정",
+      "phone": "111-1111-1111",
+      "email": "lim@email.com",
+      "sex": "남",
+      "subjectId": 1,
+      "id": 42
+    },
+    {
+      "studentNo": "041",
+      "name": "임꺽정",
+      "phone": "111-1111-1111",
+      "email": "lim@email.com",
+      "sex": "남",
+      "subjectId": 1,
+      "id": 43
+    },
+    {
+      "studentNo": "041",
+      "name": "임꺽정",
+      "phone": "111-1111-1111",
+      "email": "lim@email.com",
+      "sex": "남",
+      "subjectId": 1,
+      "id": 44
+    },
+    {
+      "studentNo": "041",
+      "name": "임꺽정",
+      "phone": "111-1111-1111",
+      "email": "lim@email.com",
+      "sex": "남",
+      "subjectId": 1,
+      "id": 45
+    }
+  ]
+}
